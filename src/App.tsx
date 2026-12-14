@@ -206,8 +206,8 @@ function Templates({templates,myTemplates,setTemplates,notify}:any){const [tab,s
 function Settings({user,notify,onSave}:any){
  const [section,setSection]=useState('个人资料');
  const [edit,setEdit]=useState(false);
- const [name,setName]=useState(user?.name||'林振伟');
- const [nickname,setNickname]=useState(user?.nickname||'振伟');
+ const [name,setName]=useState(user?.name||'Awei');
+ const [nickname,setNickname]=useState(user?.nickname||'Awei');
  const [email,setEmail]=useState(user?.email||'aweilinzheng@gmail.com');
  const [phone,setPhone]=useState(user?.phone||'+1 (415) 555-0138');
  const [saved,setSaved]=useState({name:user?.name||'林振伟',nickname:user?.nickname||'振伟',email:user?.email||'aweilinzheng@gmail.com',phone:user?.phone||'+1 (415) 555-0138'});
